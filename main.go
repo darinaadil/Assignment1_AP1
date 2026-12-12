@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/darinaadil/assignment1/library"
 	"github.com/darinaadil/assignment1/shapes"
 )
 
@@ -31,7 +32,7 @@ func main() {
 
 		switch choice {
 		case "1":
-			fmt.Println("Library exercise is not implemented yet.")
+			library.RunMenu()
 		case "2":
 			shapes.RunDemo()
 		case "3":

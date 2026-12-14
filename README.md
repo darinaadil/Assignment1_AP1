@@ -19,3 +19,8 @@ assignment1/
 ├── README.md
 ├── DECISIONS.md
 └── AI_USAGE.md
+## Verification and Self-Check
+
+- Verified all four packages (library, shapes, company, bank) and error cases with go run ..
+- Checked formatting and static diagnostics with gofmt -w . and go vet ./....
+- Reviewed structs, methods, interfaces, and error paths ahead of the Week 3 Defence Quiz.
